@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AETHER Creative Studio - Premium digital designs, modern brand identities, and next-gen web development.">
+    <title>AETHER | Immersive Creative Design Studio</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. NAVBAR -->
+    <header class="header" id="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                AETHER <span class="logo-dot"></span>
+            </a>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#" class="nav-link active">Home</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li class="nav-cta-mobile" style="display: none;">
+                    <a href="#contact" class="btn btn-primary"><span>Get In Touch</span></a>
+                </li>
+            </ul>
+            
+            <div class="nav-cta">
+                <a href="#contact" class="btn btn-secondary">
+                    <span>Get In Touch</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+            
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- 2. HERO SECTION -->
+    <section class="hero">
+        <div class="glow-spot glow-1"></div>
+        <div class="glow-spot glow-2"></div>
+        
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <div class="hero-tag">
+                    <i class="fa-solid fa-sparkles"></i> Design meets innovation
+                </div>
+                <h1 class="hero-title">
+                    Crafting Immersive <span>Digital Experiences</span>
+                </h1>
+                <p class="hero-desc">
+                    We are a high-end creative agency engineering premium web solutions, bold brand identities, and high-fidelity interfaces that captivate and convert.
+                </p>
+                <div class="hero-actions">
+                    <a href="#gallery" class="btn btn-primary">
+                        <span>Explore Our Work</span>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <span>Start A Project</span>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="hero-visual">
+                <!-- Floating badge 1 -->
+                <div class="floating-badge badge-1">
+                    <div class="badge-icon">
+                        <i class="fa-solid fa-chart-line"></i>
+                    </div>
+                    <div class="badge-info">
+                        <h4>24+</h4>
+                        <p>Active Projects</p>
+                    </div>
+                </div>
+                
+                <div class="visual-container">
+                    <img src="assets/images/hero_visual.png" alt="AETHER Futuristic 3D Render">
+                </div>
+                
+                <!-- Floating badge 2 -->
+                <div class="floating-badge badge-2">
+                    <div class="badge-icon">
+                        <i class="fa-solid fa-star" style="color: #fbbf24;"></i>
+                    </div>
+                    <div class="badge-info">
+                        <h4>4.9/5</h4>
+                        <p>Client Rating</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. SERVICES SECTION -->
+    <section class="services section" id="services">
+        <div class="glow-spot glow-1"></div>
+        
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">What We Do</span>
+                <h2 class="section-title">Our Capabilities</h2>
+                <p class="section-desc">We combine raw creativity with technical execution to solve complex design and development challenges.</p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Card 1 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    </div>
+                    <h3 class="service-title">Digital Art & UI/UX</h3>
+                    <p class="service-desc">
+                        Designing intuitive interfaces, high-fidelity mockups, and immersive layouts tailored for peak user experiences and striking visuals.
+                    </p>
+                    <a href="#contact" class="service-link">
+                        Learn More <i class="fa-solid fa-arrow-right-long"></i>
+                    </a>
+                </div>
+                
+                <!-- Card 2 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-code"></i>
+                    </div>
+                    <h3 class="service-title">Creative Engineering</h3>
+                    <p class="service-desc">
+                        Building state-of-the-art web architectures with semantic structure, modular styling, and micro-interactions optimized for performance.
+                    </p>
+                    <a href="#contact" class="service-link">
+                        Learn More <i class="fa-solid fa-arrow-right-long"></i>
+                    </a>
+                </div>
+                
+                <!-- Card 3 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-compass-drafting"></i>
+                    </div>
+                    <h3 class="service-title">Brand Identity</h3>
+                    <p class="service-desc">
+                        Crafting unique, futuristic design languages, bespoke logos, typographic systems, and cohesive styles that elevate your brand.
+                    </p>
+                    <a href="#contact" class="service-link">
+                        Learn More <i class="fa-solid fa-arrow-right-long"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. GALLERY SECTION -->
+    <section class="gallery section" id="gallery">
+        <div class="glow-spot glow-1"></div>
+        
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">Case Studies</span>
+                <h2 class="section-title">Selected Creations</h2>
+                <p class="section-desc">A curated selection of our latest projects across user interfaces, visual arts, and modern products.</p>
+            </div>
+            
+            <div class="gallery-grid">
+                <!-- Project 1 -->
+                <div class="gallery-card">
+                    <div class="gallery-image-wrapper">
+                        <img src="assets/images/gallery_web.png" alt="Decentralized Dashboard UI">
+                        <div class="gallery-overlay">
+                            <div class="gallery-overlay-content">
+                                <span class="gallery-cat">Web Application</span>
+                                <h3 class="gallery-name">Decentralized Finance Dashboard</h3>
+                                <a href="#contact" class="gallery-arrow"><i class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="gallery-info">
+                        <div class="gallery-details">
+                            <h3>Zenith Analytics</h3>
+                            <p>Premium Web UI Design</p>
+                        </div>
+                        <a href="#contact" class="gallery-link" aria-label="View project Zenith Analytics">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Project 2 -->
+                <div class="gallery-card">
+                    <div class="gallery-image-wrapper">
+                        <img src="assets/images/gallery_app.png" alt="Mobile App UI Presentation">
+                        <div class="gallery-overlay">
+                            <div class="gallery-overlay-content">
+                                <span class="gallery-cat">Mobile Interface</span>
+                                <h3 class="gallery-name">Zenith Pay App Interface</h3>
+                                <a href="#contact" class="gallery-arrow"><i class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="gallery-info">
+                        <div class="gallery-details">
+                            <h3>Zenith Pay Mobile</h3>
+                            <p>Mobile App UX Design</p>
+                        </div>
+                        <a href="#contact" class="gallery-link" aria-label="View project Zenith Pay Mobile">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Project 3 -->
+                <div class="gallery-card">
+                    <div class="gallery-image-wrapper">
+                        <img src="assets/images/gallery_branding.png" alt="Abstract Iridescent Branding Art">
+                        <div class="gallery-overlay">
+                            <div class="gallery-overlay-content">
+                                <span class="gallery-cat">Branding & 3D Art</span>
+                                <h3 class="gallery-name">Iridescent Chrome Artworks</h3>
+                                <a href="#contact" class="gallery-arrow"><i class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="gallery-info">
+                        <div class="gallery-details">
+                            <h3>Aura Liquid Shapes</h3>
+                            <p>Visual Art & Brand Style</p>
+                        </div>
+                        <a href="#contact" class="gallery-link" aria-label="View project Aura Liquid Shapes">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Project 4 -->
+                <div class="gallery-card">
+                    <div class="gallery-image-wrapper">
+                        <img src="assets/images/gallery_product.png" alt="Premium Glass Packaging Design">
+                        <div class="gallery-overlay">
+                            <div class="gallery-overlay-content">
+                                <span class="gallery-cat">Packaging Design</span>
+                                <h3 class="gallery-name">Elysian Organic Skincare</h3>
+                                <a href="#contact" class="gallery-arrow"><i class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="gallery-info">
+                        <div class="gallery-details">
+                            <h3>Elysian Organics</h3>
+                            <p>Product Identity & Mockup</p>
+                        </div>
+                        <a href="#contact" class="gallery-link" aria-label="View project Elysian Organics">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. TESTIMONIALS SECTION -->
+    <section class="testimonials section" id="testimonials">
+        <div class="glow-spot glow-1"></div>
+        
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">Reviews</span>
+                <h2 class="section-title">Client Success Stories</h2>
+                <p class="section-desc">Don't just take our word for it—see what our partners say about launching products with us.</p>
+            </div>
+            
+            <div class="testimonials-container">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card">
+                    <div>
+                        <div class="testimonial-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            "AETHER transformed our web dashboard from a standard SaaS layout into a visually stunning, highly engaging product. The feedback from our active users has been outstanding."
+                        </p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SC</div>
+                        <div class="author-info">
+                            <h4>Sarah Connor</h4>
+                            <p>VP of Design at Zenith Corp</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card">
+                    <div>
+                        <div class="testimonial-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            "Their creative vision and meticulous engineering set them apart. The responsive design handles our complex charts flawlessly across tablets and mobile viewports."
+                        </p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MK</div>
+                        <div class="author-info">
+                            <h4>Marcus Kross</h4>
+                            <p>Technical Director, NeoFinance</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card">
+                    <div>
+                        <div class="testimonial-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            "From our initial workshop to the final deployment, the team delivered top-tier branding and structure. They are absolute professionals when it comes to high-end design aesthetics."
+                        </p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">EL</div>
+                        <div class="author-info">
+                            <h4>Elena Lovelace</h4>
+                            <p>Founder, Elysian Organics</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. CONTACT SECTION -->
+    <section class="contact section" id="contact">
+        <div class="glow-spot glow-1"></div>
+        
+        <div class="container contact-wrapper">
+            <div class="contact-info-panel">
+                <div>
+                    <span class="section-tag">Get in touch</span>
+                    <h2 class="contact-sub">Let's craft something legendary together</h2>
+                    <p class="contact-intro">Have a project in mind or want to explore potential partnerships? Send us a message and our team will get back to you within 24 hours.</p>
+                </div>
+                
+                <div class="contact-methods">
+                    <!-- Method 1 -->
+                    <div class="contact-method-item">
+                        <div class="method-icon">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+                        <div class="method-details">
+                            <h4>Email Us</h4>
+                            <p>hello@aetherstudio.design</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Method 2 -->
+                    <div class="contact-method-item">
+                        <div class="method-icon">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+                        <div class="method-details">
+                            <h4>Visit Us</h4>
+                            <p>42 Neon Boulevard, San Francisco, CA</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="social-links">
+                    <a href="#" class="social-btn" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" class="social-btn" aria-label="Dribbble"><i class="fa-brands fa-dribbble"></i></a>
+                    <a href="#" class="social-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-btn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            
+            <div class="contact-form-panel">
+                <form id="contact-form" onsubmit="event.preventDefault(); alert('Message sent successfully!'); this.reset();">
+                    <div class="form-group-row">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Full Name</label>
+                            <input type="text" id="name" class="form-input" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email Address</label>
+                            <input type="email" id="email" class="form-input" placeholder="john@example.com" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="subject" class="form-label">Subject</label>
+                        <input type="text" id="subject" class="form-input" placeholder="Project Discussion" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message" class="form-label">Message</label>
+                        <textarea id="message" class="form-input" placeholder="Tell us about your project goals..." required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary" style="width: 100%; border: none;">
+                        <span>Send Message</span>
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. FOOTER SECTION -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        AETHER <span class="logo-dot"></span>
+                    </a>
+                    <p class="footer-desc">Crafting next-generation digital products, immersive user interfaces, and premium brand identities for visionary startups and enterprises.</p>
+                </div>
+                
+                <div class="footer-links-col">
+                    <h4>Navigation</h4>
+                    <a href="#" class="footer-link">Home</a>
+                    <a href="#services" class="footer-link">Services</a>
+                    <a href="#gallery" class="footer-link">Gallery</a>
+                    <a href="#testimonials" class="footer-link">Testimonials</a>
+                </div>
+                
+                <div class="footer-links-col">
+                    <h4>Agency</h4>
+                    <a href="#contact" class="footer-link">About Us</a>
+                    <a href="#contact" class="footer-link">Careers</a>
+                    <a href="#contact" class="footer-link">Press Kit</a>
+                    <a href="#contact" class="footer-link">Contact</a>
+                </div>
+                
+                <div class="footer-newsletter">
+                    <h4>Stay Updated</h4>
+                    <p>Subscribe to our newsletter for studio updates, design assets, and creative insights.</p>
+                    <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed successfully!'); this.reset();">
+                        <input type="email" class="newsletter-input" placeholder="Email Address" aria-label="Email address for newsletter" required>
+                        <button type="submit" class="newsletter-btn" aria-label="Subscribe">
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="footer-copy">&copy; 2026 AETHER Studio. All rights reserved.</p>
+                <div class="footer-policy-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- INTERACTIVE JAVASCRIPT -->
+    <script>
+        // Sticky Header Scroll Event
+        const header = document.getElementById('header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Mobile Navigation Toggle
+        const mobileToggle = document.getElementById('mobile-toggle');
+        const navMenu = document.getElementById('nav-menu');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        mobileToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            // Toggle hamburger icon between bars and X
+            const icon = mobileToggle.querySelector('i');
+            if (navMenu.classList.contains('active')) {
+                icon.className = 'fa-solid fa-xmark';
+            } else {
+                icon.className = 'fa-solid fa-bars';
+            }
+        });
+
+        // Close menu when a link is clicked
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+                mobileToggle.querySelector('i').className = 'fa-solid fa-bars';
+                
+                // Set active link visually
+                navLinks.forEach(item => item.classList.remove('active'));
+                link.classList.add('active');
+            });
+        });
+
+        // Interactive Card Glow Position Tracker
+        const cards = document.querySelectorAll('.service-card');
+        cards.forEach(card => {
+            card.addEventListener('mousemove', (e) => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                card.style.setProperty('--x', `${x}px`);
+                card.style.setProperty('--y', `${y}px`);
+            });
+        });
+    </script>
+</body>
+</html>
